@@ -1,0 +1,63 @@
+Step 1: Obtain a Sample Phishing Email
+
+From: security@githuub-support.com
+
+Subject: Security Alert - Unusual Sign-in Attempt Detected
+
+Dear User,
+
+We detected an unusual sign-in attempt on your GitHub account. Please verify your account immediately by clicking the link below:
+https://github-security-verify-login.com
+If you do not verify your account within 24 hours, your account may be temporarily suspended.
+
+Regards,
+GitHub Security Team
+
+Step 2: Examine the Sender's Email Address
+
+Sender Email:
+security@githuub-support.com
+
+Observation:
+The sender email is suspicious because it uses "githuub-support.com" instead of the official GitHub domain "github.com". This is a common phishing technique used to impersonate trusted organizations.
+
+Step 3: Identify Suspicious Links or Attachments
+
+Link:
+https://github-security-verify-login.com
+
+Observation:
+The URL is suspicious because it does not use the official GitHub domain (github.com). Instead, it uses a different domain designed to look legitimate.
+
+Attachment:
+No suspicious attachment found.
+
+Step 4: Look for Urgent or Threatening Language
+
+Urgent/Threatening Words Found:
+* "Verify your account immediately."
+* "Within 24 hours."
+* "Your account may be temporarily suspended."
+
+Observation:
+The email uses urgent and threatening language to pressure the user into clicking the link without verifying its authenticity.
+
+Step 5: Verify Presence of Spelling or Grammar Errors
+
+Observation:
+The email uses a generic greeting ("Dear User") instead of the recipient's name. No major spelling or grammar errors were found, but the wording is commonly used in phishing emails.
+
+Step 6: Check Email Headers for Discrepancies
+
+Observation:
+Email headers are not available because this is a sample phishing email created for educational purposes. Therefore, header analysis could not be performed.
+
+Step 7: Summarize Phishing Traits Found
+
+* Fake sender email domain
+* Suspicious URL
+* Generic greeting
+* Urgent language
+* Brand impersonation (GitHub)
+* No suspicious attachment
+
